@@ -1,0 +1,109 @@
+.features{
+ font-size:25px;	
+}
+h1{
+	text-align:center;
+}
+.f1{
+	font-size:32px;
+}
+.navi{
+     list-style-type: none;
+	 margin: 0;
+	 padding: 0;
+	 overflow: hidden;
+	 background-color: #1cccd6;
+}
+.navil{
+	float: left;
+	width: 25%;
+	box-sizing: border-box;
+	border: solid 1px silver;
+}
+ul li a {
+	display: block;
+	font-size: 23px;
+	color: #5e6364;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+	
+}
+ul li a:hover{
+	color: blue;
+	background-color: green;
+}
+ul{
+	width: 100%;
+}
+table{
+	border-collapse: collapse;
+	width: 100%;
+}
+table, th ,td{
+	border: 3px solid green ;
+	
+}
+th,td{
+	text-align: center;
+}
+th{
+	font-size: 20px;
+	color: blue;
+	background-color: green;
+}
+.tablecontainer{
+	 overflow-x: auto;
+	  overflow-y: auto;
+}
+input{
+	width: 100%;
+	height: 30px;
+	border-radius: 8px;
+	border: 2px solid green;
+}
+label{
+	font-size: 29px;
+}
+textarea{
+	width: 100%;
+	border: 2px solid green;
+}
+input:focus{
+	border: 2px solid cyan;
+	outline: none;
+}
+input,textarea{
+	font-size: 18px;
+}
+input[type=number]{
+	background-image: url('images/clock.png');
+	background-position: 8px 6px;
+	background-size: 20px 20px;
+	background-repeat: no-repeat;
+	padding-left: 40px;
+}
+textarea{
+	background-image: url('images/note.png');
+	background-position: 8px 6px;
+	background-size: 30px 30px;
+	background-repeat: no-repeat;
+	padding-left: 40px;
+}
+textarea:focus{
+	border: 2px solid cyan;
+	outline: none;
+}
+button{
+	background-color: cyan;
+	width: 100%;
+	height: 50px;
+}
+body{
+	background-color: #f6e4c2
+}
+@media screen and (max-width:600px){
+	.navil{
+		width: 50%;
+	}
+}
